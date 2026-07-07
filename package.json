@@ -2,8 +2,20 @@
   "name": "shatter",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "Shatter — a neon top-down space-rock shooter with a central gravity well that runs entirely in the browser.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "proof": "node scripts/verify.mjs"
+  },
   "devDependencies": {
-    "playwright": "1.61.0"
+    "playwright": "1.61.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.3"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
   }
 }
